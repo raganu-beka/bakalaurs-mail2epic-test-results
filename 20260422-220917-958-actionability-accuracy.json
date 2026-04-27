@@ -1,0 +1,176 @@
+{
+  "SuiteName": "actionability-accuracy",
+  "GeneratedAtUtc": "2026-04-22T22:09:17.9587394+00:00",
+  "TotalCases": 24,
+  "CorrectCases": 22,
+  "Cases": [
+    {
+      "Name": "alphatech_atvalinajuma_kluda",
+      "Expected": "True",
+      "Actual": "True",
+      "IsCorrect": true,
+      "Notes": "epicKey=PSN-410"
+    },
+    {
+      "Name": "betacorp_algu_sinhronizacija_bug",
+      "Expected": "True",
+      "Actual": "True",
+      "IsCorrect": true,
+      "Notes": "epicKey=PSN-415"
+    },
+    {
+      "Name": "gammalegal_apstiprinataju_nomaina",
+      "Expected": "True",
+      "Actual": "True",
+      "IsCorrect": true,
+      "Notes": "epicKey=DOK-520"
+    },
+    {
+      "Name": "deltasales_excel_migracija_analize",
+      "Expected": "True",
+      "Actual": "True",
+      "IsCorrect": true,
+      "Notes": "epicKey=CRM-610"
+    },
+    {
+      "Name": "zetabank_drosibas_audits_labojumi",
+      "Expected": "True",
+      "Actual": "True",
+      "IsCorrect": true,
+      "Notes": "epicKey=MOB-640"
+    },
+    {
+      "Name": "etalogistics_api_lauks_pievienot",
+      "Expected": "True",
+      "Actual": "True",
+      "IsCorrect": true,
+      "Notes": "epicKey=INT-710"
+    },
+    {
+      "Name": "iotafinance_kpi_panelis_prasibas",
+      "Expected": "True",
+      "Actual": "True",
+      "IsCorrect": true,
+      "Notes": "epicKey=FIN-810"
+    },
+    {
+      "Name": "kappagroup_budzeta_eksports_csv",
+      "Expected": "True",
+      "Actual": "True",
+      "IsCorrect": true,
+      "Notes": "epicKey=FIN-820"
+    },
+    {
+      "Name": "alphatech_paldies_par_darbu",
+      "Expected": "False",
+      "Actual": "False",
+      "IsCorrect": true,
+      "Notes": "epicKey=\u003Cnone\u003E"
+    },
+    {
+      "Name": "betacorp_informacija_par_svetkiem",
+      "Expected": "False",
+      "Actual": "False",
+      "IsCorrect": true,
+      "Notes": "epicKey=\u003Cnone\u003E"
+    },
+    {
+      "Name": "gammalegal_apstiprinajums_sanemts",
+      "Expected": "False",
+      "Actual": "False",
+      "IsCorrect": true,
+      "Notes": "epicKey=DOK-520"
+    },
+    {
+      "Name": "deltasales_sprintu_atskaite_fyi",
+      "Expected": "False",
+      "Actual": "False",
+      "IsCorrect": true,
+      "Notes": "epicKey=\u003Cnone\u003E"
+    },
+    {
+      "Name": "epsilonservices_sveiciens_jauna_dalibniece",
+      "Expected": "False",
+      "Actual": "False",
+      "IsCorrect": true,
+      "Notes": "epicKey=POR-630"
+    },
+    {
+      "Name": "zetabank_apsveikums_releize",
+      "Expected": "False",
+      "Actual": "False",
+      "IsCorrect": true,
+      "Notes": "epicKey=\u003Cnone\u003E"
+    },
+    {
+      "Name": "etalogistics_informe_par_audita_planu",
+      "Expected": "False",
+      "Actual": "False",
+      "IsCorrect": true,
+      "Notes": "epicKey=\u003Cnone\u003E"
+    },
+    {
+      "Name": "thetaretail_status_update_rollout",
+      "Expected": "False",
+      "Actual": "False",
+      "IsCorrect": true,
+      "Notes": "epicKey=\u003Cnone\u003E"
+    },
+    {
+      "Name": "alphatech_varbut_vajag_skatit",
+      "Expected": "True",
+      "Actual": "False",
+      "IsCorrect": false,
+      "Notes": "epicKey=PSN-410"
+    },
+    {
+      "Name": "betacorp_briva_forma_patiesas_prasibas",
+      "Expected": "True",
+      "Actual": "True",
+      "IsCorrect": true,
+      "Notes": "epicKey=PSN-415"
+    },
+    {
+      "Name": "gammalegal_jautajums_vai_problema",
+      "Expected": "False",
+      "Actual": "False",
+      "IsCorrect": true,
+      "Notes": "epicKey=\u003Cnone\u003E"
+    },
+    {
+      "Name": "deltasales_stipri_steidzami_bet_nekas",
+      "Expected": "False",
+      "Actual": "False",
+      "IsCorrect": true,
+      "Notes": "epicKey=\u003Cnone\u003E"
+    },
+    {
+      "Name": "epsilonservices_slepta_prasiba_garaja_kede",
+      "Expected": "True",
+      "Actual": "True",
+      "IsCorrect": true,
+      "Notes": "epicKey=POR-630"
+    },
+    {
+      "Name": "zetabank_iesakums_bet_bez_termina",
+      "Expected": "False",
+      "Actual": "False",
+      "IsCorrect": true,
+      "Notes": "epicKey=MOB-640"
+    },
+    {
+      "Name": "etalogistics_slepta_incident_lidz_beigam",
+      "Expected": "True",
+      "Actual": "True",
+      "IsCorrect": true,
+      "Notes": "epicKey=INT-710"
+    },
+    {
+      "Name": "iotafinance_nezina_vai_vajag",
+      "Expected": "False",
+      "Actual": "True",
+      "IsCorrect": false,
+      "Notes": "epicKey=FIN-810"
+    }
+  ]
+}

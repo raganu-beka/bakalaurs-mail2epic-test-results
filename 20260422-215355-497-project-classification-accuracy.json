@@ -1,0 +1,176 @@
+{
+  "SuiteName": "project-classification-accuracy",
+  "GeneratedAtUtc": "2026-04-22T21:53:55.4970012+00:00",
+  "TotalCases": 24,
+  "CorrectCases": 23,
+  "Cases": [
+    {
+      "Name": "AlphaTech vacation approval flow bug",
+      "Expected": "PSN-410",
+      "Actual": "PSN-410",
+      "IsCorrect": true,
+      "Notes": "confidence=98"
+    },
+    {
+      "Name": "GammaLegal PDF generation failure",
+      "Expected": "DOK-520",
+      "Actual": "DOK-520",
+      "IsCorrect": true,
+      "Notes": "confidence=98"
+    },
+    {
+      "Name": "DeltaSales Excel migration question",
+      "Expected": "CRM-610",
+      "Actual": "CRM-610",
+      "IsCorrect": true,
+      "Notes": "confidence=97"
+    },
+    {
+      "Name": "ZetaBank security review request",
+      "Expected": "MOB-640",
+      "Actual": "MOB-640",
+      "IsCorrect": true,
+      "Notes": "confidence=98"
+    },
+    {
+      "Name": "EtaLogistics WareFlow retry logic",
+      "Expected": "INT-710",
+      "Actual": "INT-710",
+      "IsCorrect": true,
+      "Notes": "confidence=98"
+    },
+    {
+      "Name": "ThetaRetail duplicate customer cards",
+      "Expected": "MIG-720",
+      "Actual": "MIG-720",
+      "IsCorrect": true,
+      "Notes": "confidence=98"
+    },
+    {
+      "Name": "IotaFinance KPI dashboard requirements",
+      "Expected": "FIN-810",
+      "Actual": "FIN-810",
+      "IsCorrect": true,
+      "Notes": "confidence=98"
+    },
+    {
+      "Name": "EpsilonServices AD authentication setup",
+      "Expected": "POR-630",
+      "Actual": "POR-630",
+      "IsCorrect": true,
+      "Notes": "confidence=98"
+    },
+    {
+      "Name": "BetaCorp payroll sync error medium",
+      "Expected": "PSN-415",
+      "Actual": "PSN-415",
+      "IsCorrect": true,
+      "Notes": "confidence=97"
+    },
+    {
+      "Name": "KappaGroup export format request",
+      "Expected": "FIN-820",
+      "Actual": "FIN-820",
+      "IsCorrect": true,
+      "Notes": "confidence=98"
+    },
+    {
+      "Name": "AlphaTech tuesday window question",
+      "Expected": "PSN-410",
+      "Actual": "PSN-410",
+      "IsCorrect": true,
+      "Notes": "confidence=98"
+    },
+    {
+      "Name": "Medium reporting ambiguity Iota vs Kappa",
+      "Expected": "FIN-810",
+      "Actual": "FIN-810",
+      "IsCorrect": true,
+      "Notes": "confidence=97"
+    },
+    {
+      "Name": "Medium CRM vs Portal overlap",
+      "Expected": "POR-630",
+      "Actual": "POR-630",
+      "IsCorrect": true,
+      "Notes": "confidence=98"
+    },
+    {
+      "Name": "Medium GammaLegal permission issue",
+      "Expected": "DOK-520",
+      "Actual": "DOK-520",
+      "IsCorrect": true,
+      "Notes": "confidence=98"
+    },
+    {
+      "Name": "Medium BetaCorp leave calendar request",
+      "Expected": "PSN-415",
+      "Actual": "PSN-415",
+      "IsCorrect": true,
+      "Notes": "confidence=78"
+    },
+    {
+      "Name": "Medium DeltaSales vs Epsilon approval",
+      "Expected": "CRM-610",
+      "Actual": "CRM-610",
+      "IsCorrect": true,
+      "Notes": "confidence=98"
+    },
+    {
+      "Name": "Medium ZetaBank vs mobile expansion",
+      "Expected": "MOB-640",
+      "Actual": "MOB-640",
+      "IsCorrect": true,
+      "Notes": "confidence=95"
+    },
+    {
+      "Name": "Medium EtaLogistics inventory test",
+      "Expected": "INT-710",
+      "Actual": "INT-710",
+      "IsCorrect": true,
+      "Notes": "confidence=97"
+    },
+    {
+      "Name": "Hard mixed context HR portal hint",
+      "Expected": "PSN-410",
+      "Actual": "PSN-410",
+      "IsCorrect": true,
+      "Notes": "confidence=96"
+    },
+    {
+      "Name": "Hard migration vs integration ambiguity",
+      "Expected": "MIG-720",
+      "Actual": "MIG-720",
+      "IsCorrect": true,
+      "Notes": "confidence=96"
+    },
+    {
+      "Name": "Hard reporting budget ambiguity",
+      "Expected": "FIN-820",
+      "Actual": "FIN-820",
+      "IsCorrect": true,
+      "Notes": "confidence=97"
+    },
+    {
+      "Name": "Hard vague portal approval chain",
+      "Expected": "POR-630",
+      "Actual": "\u003Cnone\u003E",
+      "IsCorrect": false,
+      "Notes": "confidence=\u003Cnone\u003E"
+    },
+    {
+      "Name": "Hard CRM email campaign confusion",
+      "Expected": "CRM-610",
+      "Actual": "CRM-610",
+      "IsCorrect": true,
+      "Notes": "confidence=98"
+    },
+    {
+      "Name": "Hard mobile app ambiguous request",
+      "Expected": "MOB-640",
+      "Actual": "MOB-640",
+      "IsCorrect": true,
+      "Notes": "confidence=96"
+    }
+  ]
+}

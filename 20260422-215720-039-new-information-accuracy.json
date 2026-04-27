@@ -1,0 +1,176 @@
+{
+  "SuiteName": "new-information-accuracy",
+  "GeneratedAtUtc": "2026-04-22T21:57:20.0398927+00:00",
+  "TotalCases": 24,
+  "CorrectCases": 18,
+  "Cases": [
+    {
+      "Name": "Atva\u013Cin\u0101jumi - jauns piem\u0113rs ar datumiem",
+      "Expected": "True",
+      "Actual": "True",
+      "IsCorrect": true,
+      "Notes": "commentPresent=True"
+    },
+    {
+      "Name": "Atva\u013Cin\u0101jumi - pateic\u012Bba bez jauna satura",
+      "Expected": "False",
+      "Actual": "True",
+      "IsCorrect": false,
+      "Notes": "commentPresent=False"
+    },
+    {
+      "Name": "Algu sinhroniz\u0101cija - konkr\u0113ts importa faila nosaukums",
+      "Expected": "True",
+      "Actual": "True",
+      "IsCorrect": true,
+      "Notes": "commentPresent=True"
+    },
+    {
+      "Name": "Algu sinhroniz\u0101cija - atg\u0101din\u0101jums bez delta",
+      "Expected": "False",
+      "Actual": "True",
+      "IsCorrect": false,
+      "Notes": "commentPresent=True"
+    },
+    {
+      "Name": "PDF \u0123ener\u0113\u0161ana - jauns k\u013C\u016Bdas gad\u012Bjums maz\u0101kam dokumentam",
+      "Expected": "True",
+      "Actual": "True",
+      "IsCorrect": true,
+      "Notes": "commentPresent=True"
+    },
+    {
+      "Name": "PDF \u0123ener\u0113\u0161ana - gara pateic\u012Bba bez delta",
+      "Expected": "False",
+      "Actual": "True",
+      "IsCorrect": false,
+      "Notes": "commentPresent=True"
+    },
+    {
+      "Name": "CRM migr\u0101cija - klients izv\u0113l\u0113jies scen\u0101riju",
+      "Expected": "True",
+      "Actual": "True",
+      "IsCorrect": true,
+      "Notes": "commentPresent=True"
+    },
+    {
+      "Name": "CRM migr\u0101cija - visp\u0101r\u012Bgs jaut\u0101jums bez delta",
+      "Expected": "False",
+      "Actual": "False",
+      "IsCorrect": true,
+      "Notes": "commentPresent=False"
+    },
+    {
+      "Name": "AD kart\u0113\u0161ana - klients pied\u0101v\u0101 priorit\u0101tes lo\u0123iku",
+      "Expected": "True",
+      "Actual": "True",
+      "IsCorrect": true,
+      "Notes": "commentPresent=True"
+    },
+    {
+      "Name": "AD kart\u0113\u0161ana - gara zi\u0146a bez jaunas inform\u0101cijas",
+      "Expected": "False",
+      "Actual": "True",
+      "IsCorrect": false,
+      "Notes": "commentPresent=True"
+    },
+    {
+      "Name": "WareFlow API - pieg\u0101d\u0101t\u0101js atbild\u0113jis ar limitu",
+      "Expected": "True",
+      "Actual": "True",
+      "IsCorrect": true,
+      "Notes": "commentPresent=True"
+    },
+    {
+      "Name": "WareFlow API - vienk\u0101r\u0161a pateic\u012Bba",
+      "Expected": "False",
+      "Actual": "False",
+      "IsCorrect": true,
+      "Notes": "commentPresent=False"
+    },
+    {
+      "Name": "Produktu katalogs - klients pie\u0146\u0113mis l\u0113mumu",
+      "Expected": "True",
+      "Actual": "True",
+      "IsCorrect": true,
+      "Notes": "commentPresent=True"
+    },
+    {
+      "Name": "Produktu katalogs - atk\u0101rtojums bez satura",
+      "Expected": "False",
+      "Actual": "False",
+      "IsCorrect": true,
+      "Notes": "commentPresent=False"
+    },
+    {
+      "Name": "Power BI RLS - papildu atskaites ar to pa\u0161u probl\u0113mu",
+      "Expected": "True",
+      "Actual": "True",
+      "IsCorrect": true,
+      "Notes": "commentPresent=True"
+    },
+    {
+      "Name": "Power BI RLS - pateic\u012Bba un apstiprin\u0101jums",
+      "Expected": "False",
+      "Actual": "False",
+      "IsCorrect": true,
+      "Notes": "commentPresent=False"
+    },
+    {
+      "Name": "Atva\u013Cin\u0101jumi - log izraksts ar trigera nosaukumu",
+      "Expected": "True",
+      "Actual": "True",
+      "IsCorrect": true,
+      "Notes": "commentPresent=True"
+    },
+    {
+      "Name": "PDF \u0123ener\u0113\u0161ana - gara zi\u0146a ar biroja kontekstu bez delta",
+      "Expected": "False",
+      "Actual": "False",
+      "IsCorrect": true,
+      "Notes": "commentPresent=False"
+    },
+    {
+      "Name": "CRM migr\u0101cija - papildu re\u0123ions ar liel\u0101ku failu",
+      "Expected": "True",
+      "Actual": "True",
+      "IsCorrect": true,
+      "Notes": "commentPresent=True"
+    },
+    {
+      "Name": "AD kart\u0113\u0161ana - tikai apstiprin\u0101jums, ka sa\u0146emts",
+      "Expected": "False",
+      "Actual": "False",
+      "IsCorrect": true,
+      "Notes": "commentPresent=False"
+    },
+    {
+      "Name": "WareFlow API - jauns biznesa konteksts ar ra\u017Eotni",
+      "Expected": "True",
+      "Actual": "True",
+      "IsCorrect": true,
+      "Notes": "commentPresent=True"
+    },
+    {
+      "Name": "Produktu katalogs - atg\u0101din\u0101jums ar iek\u0161\u0113ju info",
+      "Expected": "False",
+      "Actual": "True",
+      "IsCorrect": false,
+      "Notes": "commentPresent=True"
+    },
+    {
+      "Name": "Power BI RLS - jauns termi\u0146\u0161 sl\u0113pts gar\u0101 zi\u0146\u0101",
+      "Expected": "True",
+      "Actual": "True",
+      "IsCorrect": true,
+      "Notes": "commentPresent=True"
+    },
+    {
+      "Name": "Algu sinhroniz\u0101cija - gara zi\u0146a ar nesaist\u012Btu kontekstu",
+      "Expected": "False",
+      "Actual": "True",
+      "IsCorrect": false,
+      "Notes": "commentPresent=True"
+    }
+  ]
+}
